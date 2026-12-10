@@ -1,0 +1,836 @@
+make: Nothing to be done for 'all'.
+Vantage point: codespace
+Header time (UTC): Thu Dec 10 20:04:57 UTC 2026
+
+--- Hostname ---
+codespaces-62764e
+
+--- uname -a ---
+Linux codespaces-62764e 6.8.0-1070-azure #78~22.04.1-Ubuntu SMP Thu Sep 24 18:46:45 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+--- Git commit ---
+92cdda2
+
+--- OpenSSL version ---
+OpenSSL 3.5.8 25 Aug 2026 (Library: OpenSSL 3.5.8 25 Aug 2026)
+
+--- curl --version ---
+curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+Release-Date: 2023-12-06, security patched: 8.5.0-2ubuntu10.16
+Protocols: dict file ftp ftps gopher gophers http https imap imaps ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp
+Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd
+
+--- IPv4 addresses and prefixes ---
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    inet 10.0.0.188/16 metric 100 brd 10.0.255.255 scope global eth0
+       valid_lft forever preferred_lft forever
+3: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+
+--- Default route ---
+default via 10.0.0.1 dev eth0 proto dhcp src 10.0.0.188 metric 100 
+10.0.0.0/16 dev eth0 proto kernel scope link src 10.0.0.188 metric 100 
+10.0.0.1 dev eth0 proto dhcp scope link src 10.0.0.188 metric 100 
+168.63.129.16 via 10.0.0.1 dev eth0 proto dhcp src 10.0.0.188 metric 100 
+169.254.169.254 via 10.0.0.1 dev eth0 proto dhcp src 10.0.0.188 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+
+--- Neighbor table ---
+10.0.0.1 dev eth0 lladdr 12:34:56:78:9a:bc REACHABLE 
+
+=== public address ===
+Started: 2026-12-10T20:04:58Z
+Request URL: https://checkip.amazonaws.com/
+Returned address: 4.155.74.48
+curl exit status: 0
+
+=== who owns it ===
+Started: 2026-12-10T20:04:58Z
+
+RIPEstat network-info for 4.155.74.48:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:13.645837","query_id":"20261210200458-565adb89-62a1-4398-a5a4-7d203a5d39df","process_time":13,"server_id":"app181","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:04:58.648458","data":{"asns":["8075"],"prefix":"4.144.0.0/12"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS8075:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:09:44.294542","query_id":"20261210200459-e4463e99-a25f-4757-b5e7-c289a6b3f714","process_time":7,"server_id":"app194","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:04:59.167996","data":{"type":"as","resource":"8075","block":{"resource":"7723-8191","desc":"Assigned by ARIN","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+Resolve Boise State (www.boisestate.edu) with tlscheck -4:
+www.boisestate.edu:443
+  Trial 1:
+    DNS: 0.564 ms for www.boisestate.edu -> 23.185.0.4:443
+    Connect: 5.250 ms
+    4-tuple: local=10.0.0.188:35688 remote=23.185.0.4:443
+    Handshake: 8.436 ms; TLS TLSv1.3; cipher TLS_AES_128_GCM_SHA256; group x25519
+Certificate:
+  Subject Alternative Names (DNS): boise-state.implem-fe4.ps-pantheon.com, boisestate.edu, pan-live.boisestate.edu, www.boisestate.edu
+  Validity: 90.00 days total, 42.46 days remaining
+  Chain (server order):
+    [1] Subject: CN=boise-state.implem-fe4.ps-pantheon.com
+        Issuer:  CN=YR1,O=Let's Encrypt,C=US
+    [2] Subject: CN=YR1,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YR,O=ISRG,C=US
+    [3] Subject: CN=Root YR,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - www.boisestate.edu matches DNS SAN www.boisestate.edu
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 5.250 ms, median 5.250 ms (1 successful)
+  Handshake time: min 8.436 ms, median 8.436 ms (1 successful)
+tlscheck exit status: 0
+Target IPv4 address: 23.185.0.4
+
+RIPEstat network-info for 23.185.0.4:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:14.710573","query_id":"20261210200459-438b432e-aef7-4b50-9353-891146df6560","process_time":13,"server_id":"app174","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:04:59.712639","data":{"asns":["54113"],"prefix":"23.185.0.0/24"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS54113:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:07:21.502616","query_id":"20261210200500-b3971211-90ae-479f-869c-427094d3e943","process_time":13,"server_id":"app161","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:00.223767","data":{"type":"as","resource":"54113","block":{"resource":"53248-54271","desc":"Assigned by ARIN","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"FASTLY - Fastly, Inc.","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+Resolve CDN (example.com) with tlscheck -4:
+example.com:443
+  Trial 1:
+    DNS: 2.598 ms for example.com -> 172.66.147.243:443
+    Connect: 6.055 ms
+    4-tuple: local=10.0.0.188:41974 remote=172.66.147.243:443
+    Handshake: 13.944 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): example.com, *.example.com
+  Validity: 90.00 days total, 74.16 days remaining
+  Chain (server order):
+    [1] Subject: CN=example.com
+        Issuer:  CN=Cloudflare TLS Issuing ECC CA 3,O=SSL Corporation,C=US
+    [2] Subject: CN=Cloudflare TLS Issuing ECC CA 3,O=SSL Corporation,C=US
+        Issuer:  CN=SSL.com TLS Transit ECC CA R2,O=SSL Corporation,C=US
+    [3] Subject: CN=SSL.com TLS Transit ECC CA R2,O=SSL Corporation,C=US
+        Issuer:  CN=SSL.com TLS ECC Root CA 2022,O=SSL Corporation,C=US
+    [4] Subject: CN=SSL.com TLS ECC Root CA 2022,O=SSL Corporation,C=US
+        Issuer:  CN=AAA Certificate Services,O=Comodo CA Limited,L=Salford,ST=Greater Manchester,C=GB
+  dates   ok - all server certificates are valid now
+  name    ok - example.com matches DNS SAN example.com
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 6.055 ms, median 6.055 ms (1 successful)
+  Handshake time: min 13.944 ms, median 13.944 ms (1 successful)
+tlscheck exit status: 0
+Target IPv4 address: 172.66.147.243
+
+RIPEstat network-info for 172.66.147.243:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:15.777998","query_id":"20261210200500-8c028178-efa5-4412-a2e6-16c2eaae3128","process_time":9,"server_id":"app172","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:00.778969","data":{"asns":["13335"],"prefix":"172.66.144.0/20"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS13335:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:06:07.190579","query_id":"20261210200501-b466a71b-7d9a-464a-9ccd-29583686dfb6","process_time":5,"server_id":"app176","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:01.275274","data":{"type":"as","resource":"13335","block":{"resource":"13312-15359","desc":"Assigned by ARIN","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"CLOUDFLARENET - Cloudflare, Inc.","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+Resolve Utah (mirrors.xmission.com) with tlscheck -4:
+mirrors.xmission.com:443
+  Trial 1:
+    DNS: 0.583 ms for mirrors.xmission.com -> 198.60.22.13:443
+    Connect: 32.021 ms
+    4-tuple: local=10.0.0.188:51314 remote=198.60.22.13:443
+    Handshake: 36.852 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): *.xmission.com, xmission.com
+  Validity: 199.00 days total, 91.16 days remaining
+  Chain (server order):
+    [1] Subject: CN=*.xmission.com,O=XMission,L=Salt Lake City,ST=Utah,C=US
+        Issuer:  CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1,O=DigiCert Inc,C=US
+    [2] Subject: CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1,O=DigiCert Inc,C=US
+        Issuer:  CN=DigiCert Global Root G2,OU=www.digicert.com,O=DigiCert Inc,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - mirrors.xmission.com matches DNS SAN *.xmission.com
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 2 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 32.021 ms, median 32.021 ms (1 successful)
+  Handshake time: min 36.852 ms, median 36.852 ms (1 successful)
+tlscheck exit status: 0
+Target IPv4 address: 198.60.22.13
+
+RIPEstat network-info for 198.60.22.13:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:16.864295","query_id":"20261210200501-96c2bcda-1b86-4a37-82b6-88f332f82300","process_time":15,"server_id":"app189","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:01.866891","data":{"asns":["6315"],"prefix":"198.60.22.0/24"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS6315:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:05:48.335006","query_id":"20261210200505-dadf273c-819c-4db6-964d-ef80dc9624f2","process_time":7,"server_id":"app199","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:05.409880","data":{"type":"as","resource":"6315","block":{"resource":"5632-6655","desc":"Assigned by ARIN","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"XMISSION - XMission, L.C.","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+Resolve California (mirrors.ocf.berkeley.edu) with tlscheck -4:
+mirrors.ocf.berkeley.edu:443
+  Trial 1:
+    DNS: 2.548 ms for mirrors.ocf.berkeley.edu -> 169.229.200.70:443
+    Connect: 24.403 ms
+    4-tuple: local=10.0.0.188:60328 remote=169.229.200.70:443
+    Handshake: 36.776 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): apt.ocf.berkeley.edu, apt.ocf.io, fallingrocks.ocf.berkeley.edu, fallingrocks.ocf.io, mirrors.ocf.berkeley.edu, mirrors.ocf.io
+  Validity: 90.00 days total, 43.89 days remaining
+  Chain (server order):
+    [1] Subject: CN=fallingrocks.ocf.berkeley.edu
+        Issuer:  CN=YE1,O=Let's Encrypt,C=US
+    [2] Subject: CN=YE1,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YE,O=ISRG,C=US
+    [3] Subject: CN=Root YE,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X2,O=Internet Security Research Group,C=US
+    [4] Subject: CN=ISRG Root X2,O=Internet Security Research Group,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - mirrors.ocf.berkeley.edu matches DNS SAN mirrors.ocf.berkeley.edu
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 24.403 ms, median 24.403 ms (1 successful)
+  Handshake time: min 36.776 ms, median 36.776 ms (1 successful)
+tlscheck exit status: 0
+Target IPv4 address: 169.229.200.70
+
+RIPEstat network-info for 169.229.200.70:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:21.018282","query_id":"20261210200506-0aad9ad1-1ed7-4b3c-b600-2c6c7712fdd1","process_time":15,"server_id":"app191","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:06.021310","data":{"asns":["25"],"prefix":"169.229.0.0/16"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS25:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:05:57.973426","query_id":"20261210200506-baddcb6a-827a-4690-82cd-ef404cc122fa","process_time":5,"server_id":"app198","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:06.519288","data":{"type":"as","resource":"25","block":{"resource":"1-1876","desc":"Assigned by ARIN","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"UCB - University of California at Berkeley","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+Resolve New York (mirrors.rit.edu) with tlscheck -4:
+mirrors.rit.edu:443
+  Trial 1:
+    DNS: 0.583 ms for mirrors.rit.edu -> 129.21.171.72:443
+    Connect: 72.594 ms
+    4-tuple: local=10.0.0.188:57348 remote=129.21.171.72:443
+    Handshake: 75.109 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): mirrors.rit.edu
+  Validity: 198.00 days total, 168.89 days remaining
+  Chain (server order):
+    [1] Subject: CN=mirrors.rit.edu
+        Issuer:  CN=SSL.com TLS Issuing RSA CA R1,O=SSL Corporation,C=US
+    [2] Subject: CN=SSL.com TLS Issuing RSA CA R1,O=SSL Corporation,C=US
+        Issuer:  CN=SSL.com TLS RSA Root CA 2022,O=SSL Corporation,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - mirrors.rit.edu matches DNS SAN mirrors.rit.edu
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 2 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 72.594 ms, median 72.594 ms (1 successful)
+  Handshake time: min 75.109 ms, median 75.109 ms (1 successful)
+tlscheck exit status: 0
+Target IPv4 address: 129.21.171.72
+
+RIPEstat network-info for 129.21.171.72:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:22.188301","query_id":"20261210200507-f18e02be-e03e-47b9-a653-93127aa0973f","process_time":8,"server_id":"app188","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:07.189338","data":{"asns":["4385"],"prefix":"129.21.0.0/16"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS4385:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:05:59.281141","query_id":"20261210200508-90e21edd-7c43-4462-a275-6584f119d455","process_time":12,"server_id":"app174","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:08.770536","data":{"type":"as","resource":"4385","block":{"resource":"3354-4607","desc":"Assigned by ARIN","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"RIT-ASN - Rochester Institute of Technology","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+Resolve Germany (ftp.fau.de) with tlscheck -4:
+ftp.fau.de:443
+  Trial 1:
+    DNS: 0.588 ms for ftp.fau.de -> 131.188.12.211:443
+    Connect: 149.461 ms
+    4-tuple: local=10.0.0.188:57064 remote=131.188.12.211:443
+    Handshake: 158.170 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): ftp.fau.de, ftp.uni-erlangen.de, ftp.rrze.uni-erlangen.de
+  Validity: 199.00 days total, 162.52 days remaining
+  Chain (server order):
+    [1] Subject: CN=ftp.fau.de,O=Friedrich-Alexander-Universitaet Erlangen-Nuernberg,ST=Bayern,C=DE
+        Issuer:  CN=GEANT TLS ECC 1,O=Hellenic Academic and Research Institutions CA,C=GR
+    [2] Subject: CN=GEANT TLS ECC 1,O=Hellenic Academic and Research Institutions CA,C=GR
+        Issuer:  CN=HARICA TLS ECC Root CA 2021,O=Hellenic Academic and Research Institutions CA,C=GR
+    [3] Subject: CN=HARICA TLS ECC Root CA 2021,O=Hellenic Academic and Research Institutions CA,C=GR
+        Issuer:  CN=Hellenic Academic and Research Institutions ECC RootCA 2015,O=Hellenic Academic and Research Institutions Cert. Authority,L=Athens,C=GR
+  dates   ok - all server certificates are valid now
+  name    ok - ftp.fau.de matches DNS SAN ftp.fau.de
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 2 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 149.461 ms, median 149.461 ms (1 successful)
+  Handshake time: min 158.170 ms, median 158.170 ms (1 successful)
+tlscheck exit status: 0
+Target IPv4 address: 131.188.12.211
+
+RIPEstat network-info for 131.188.12.211:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:24.611571","query_id":"20261210200509-cc448335-55b6-40c2-b997-3c2f6889dbd8","process_time":7,"server_id":"app176","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:09.612352","data":{"asns":["680"],"prefix":"131.188.0.0/16"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS680:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:06:00.879533","query_id":"20261210200510-22d07a09-d2df-4ac0-ab8f-4d6a9f1877ee","process_time":6,"server_id":"app195","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:10.098336","data":{"type":"as","resource":"680","block":{"resource":"1-1876","desc":"Assigned by ARIN","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+Resolve Japan (ftp.jaist.ac.jp) with tlscheck -4:
+ftp.jaist.ac.jp:443
+  Trial 1:
+    DNS: 0.547 ms for ftp.jaist.ac.jp -> 150.65.7.130:443
+    Connect: 107.018 ms
+    4-tuple: local=10.0.0.188:41958 remote=150.65.7.130:443
+    Handshake: 231.029 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group secp256r1
+Certificate:
+  Subject Alternative Names (DNS): ftp.jaist.ac.jp
+  Validity: 90.00 days total, 71.82 days remaining
+  Chain (server order):
+    [1] Subject: CN=ftp.jaist.ac.jp
+        Issuer:  CN=YE2,O=Let's Encrypt,C=US
+    [2] Subject: CN=YE2,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YE,O=ISRG,C=US
+    [3] Subject: CN=Root YE,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X2,O=Internet Security Research Group,C=US
+    [4] Subject: CN=ISRG Root X2,O=Internet Security Research Group,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - ftp.jaist.ac.jp matches DNS SAN ftp.jaist.ac.jp
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 107.018 ms, median 107.018 ms (1 successful)
+  Handshake time: min 231.029 ms, median 231.029 ms (1 successful)
+tlscheck exit status: 0
+Target IPv4 address: 150.65.7.130
+
+RIPEstat network-info for 150.65.7.130:
+{"messages":[],"see_also":[],"version":"1.1","data_call_name":"network-info","data_call_status":"supported","cached":false,"expiry":"2026-12-10T20:05:25.974486","query_id":"20261210200510-d830c22e-6053-489c-a678-9e6f749af396","process_time":16,"server_id":"app178","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:10.977562","data":{"asns":["17932"],"prefix":"150.65.0.0/16"}}
+curl exit status: 0
+
+RIPEstat as-overview for AS17932:
+{"messages":[],"see_also":[],"version":"1.3","data_call_name":"as-overview","data_call_status":"supported - based on 2.1","cached":true,"expiry":"2026-12-10T20:06:04.327826","query_id":"20261210200511-18f8ee77-8aab-45d0-93b8-30cd9749d105","process_time":14,"server_id":"app174","build_version":"v0.12.8-2026.12.10","pipeline":"1566251","status":"ok","status_code":200,"time":"2026-12-10T20:05:11.988992","data":{"type":"as","resource":"17932","block":{"resource":"17408-18431","desc":"Assigned by APNIC","name":"IANA 16-bit Autonomous System (AS) Numbers Registry"},"holder":"JAIST - Japan Advanced Institute of Science and Technology","announced":true,"query_starttime":"2026-12-10T16:00:00","query_endtime":"2026-12-10T16:00:00"}}
+curl exit status: 0
+
+=== handshake boise_state ===
+Started: 2026-12-10T20:05:12Z
+www.boisestate.edu:443
+  Trial 1:
+    DNS: 0.654 ms for www.boisestate.edu -> 23.185.0.4:443
+    Connect: 5.320 ms
+    4-tuple: local=10.0.0.188:40106 remote=23.185.0.4:443
+    Handshake: 10.696 ms; TLS TLSv1.3; cipher TLS_AES_128_GCM_SHA256; group x25519
+  Trial 2:
+    DNS: 0.339 ms for www.boisestate.edu -> 23.185.0.4:443
+    Connect: 5.482 ms
+    4-tuple: local=10.0.0.188:40112 remote=23.185.0.4:443
+    Handshake: 8.814 ms; TLS TLSv1.3; cipher TLS_AES_128_GCM_SHA256; group x25519
+  Trial 3:
+    DNS: 0.490 ms for www.boisestate.edu -> 23.185.0.4:443
+    Connect: 5.257 ms
+    4-tuple: local=10.0.0.188:40116 remote=23.185.0.4:443
+    Handshake: 11.292 ms; TLS TLSv1.3; cipher TLS_AES_128_GCM_SHA256; group x25519
+  Trial 4:
+    DNS: 0.833 ms for www.boisestate.edu -> 23.185.0.4:443
+    Connect: 5.266 ms
+    4-tuple: local=10.0.0.188:40124 remote=23.185.0.4:443
+    Handshake: 9.584 ms; TLS TLSv1.3; cipher TLS_AES_128_GCM_SHA256; group x25519
+  Trial 5:
+    DNS: 0.542 ms for www.boisestate.edu -> 23.185.0.4:443
+    Connect: 6.771 ms
+    4-tuple: local=10.0.0.188:40130 remote=23.185.0.4:443
+    Handshake: 9.421 ms; TLS TLSv1.3; cipher TLS_AES_128_GCM_SHA256; group x25519
+Certificate:
+  Subject Alternative Names (DNS): boise-state.implem-fe4.ps-pantheon.com, boisestate.edu, pan-live.boisestate.edu, www.boisestate.edu
+  Validity: 90.00 days total, 42.46 days remaining
+  Chain (server order):
+    [1] Subject: CN=boise-state.implem-fe4.ps-pantheon.com
+        Issuer:  CN=YR1,O=Let's Encrypt,C=US
+    [2] Subject: CN=YR1,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YR,O=ISRG,C=US
+    [3] Subject: CN=Root YR,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - www.boisestate.edu matches DNS SAN www.boisestate.edu
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 5.257 ms, median 5.320 ms (5 successful)
+  Handshake time: min 8.814 ms, median 9.584 ms (5 successful)
+Exit status: 0
+
+=== handshake cdn ===
+Started: 2026-12-10T20:05:12Z
+example.com:443
+  Trial 1:
+    DNS: 0.782 ms for example.com -> 104.20.23.154:443
+    Connect: 5.171 ms
+    4-tuple: local=10.0.0.188:51784 remote=104.20.23.154:443
+    Handshake: 11.654 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 2:
+    DNS: 0.484 ms for example.com -> 104.20.23.154:443
+    Connect: 5.830 ms
+    4-tuple: local=10.0.0.188:51792 remote=104.20.23.154:443
+    Handshake: 12.230 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 3:
+    DNS: 0.559 ms for example.com -> 104.20.23.154:443
+    Connect: 7.556 ms
+    4-tuple: local=10.0.0.188:51808 remote=104.20.23.154:443
+    Handshake: 12.959 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 4:
+    DNS: 0.680 ms for example.com -> 104.20.23.154:443
+    Connect: 6.018 ms
+    4-tuple: local=10.0.0.188:51812 remote=104.20.23.154:443
+    Handshake: 13.475 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 5:
+    DNS: 0.573 ms for example.com -> 104.20.23.154:443
+    Connect: 5.412 ms
+    4-tuple: local=10.0.0.188:51822 remote=104.20.23.154:443
+    Handshake: 10.832 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): example.com, *.example.com
+  Validity: 90.00 days total, 74.16 days remaining
+  Chain (server order):
+    [1] Subject: CN=example.com
+        Issuer:  CN=Cloudflare TLS Issuing ECC CA 3,O=SSL Corporation,C=US
+    [2] Subject: CN=Cloudflare TLS Issuing ECC CA 3,O=SSL Corporation,C=US
+        Issuer:  CN=SSL.com TLS Transit ECC CA R2,O=SSL Corporation,C=US
+    [3] Subject: CN=SSL.com TLS Transit ECC CA R2,O=SSL Corporation,C=US
+        Issuer:  CN=SSL.com TLS ECC Root CA 2022,O=SSL Corporation,C=US
+    [4] Subject: CN=SSL.com TLS ECC Root CA 2022,O=SSL Corporation,C=US
+        Issuer:  CN=AAA Certificate Services,O=Comodo CA Limited,L=Salford,ST=Greater Manchester,C=GB
+  dates   ok - all server certificates are valid now
+  name    ok - example.com matches DNS SAN example.com
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 5.171 ms, median 5.830 ms (5 successful)
+  Handshake time: min 10.832 ms, median 12.230 ms (5 successful)
+Exit status: 0
+
+=== handshake utah ===
+Started: 2026-12-10T20:05:12Z
+mirrors.xmission.com:443
+  Trial 1:
+    DNS: 0.776 ms for mirrors.xmission.com -> 198.60.22.13:443
+    Connect: 31.915 ms
+    4-tuple: local=10.0.0.188:60090 remote=198.60.22.13:443
+    Handshake: 36.633 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 2:
+    DNS: 0.857 ms for mirrors.xmission.com -> 198.60.22.13:443
+    Connect: 31.402 ms
+    4-tuple: local=10.0.0.188:60106 remote=198.60.22.13:443
+    Handshake: 36.128 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 3:
+    DNS: 0.844 ms for mirrors.xmission.com -> 198.60.22.13:443
+    Connect: 31.900 ms
+    4-tuple: local=10.0.0.188:60108 remote=198.60.22.13:443
+    Handshake: 35.851 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 4:
+    DNS: 0.649 ms for mirrors.xmission.com -> 198.60.22.13:443
+    Connect: 31.848 ms
+    4-tuple: local=10.0.0.188:60118 remote=198.60.22.13:443
+    Handshake: 36.013 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 5:
+    DNS: 1.680 ms for mirrors.xmission.com -> 198.60.22.13:443
+    Connect: 31.211 ms
+    4-tuple: local=10.0.0.188:60132 remote=198.60.22.13:443
+    Handshake: 35.669 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): *.xmission.com, xmission.com
+  Validity: 199.00 days total, 91.16 days remaining
+  Chain (server order):
+    [1] Subject: CN=*.xmission.com,O=XMission,L=Salt Lake City,ST=Utah,C=US
+        Issuer:  CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1,O=DigiCert Inc,C=US
+    [2] Subject: CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1,O=DigiCert Inc,C=US
+        Issuer:  CN=DigiCert Global Root G2,OU=www.digicert.com,O=DigiCert Inc,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - mirrors.xmission.com matches DNS SAN *.xmission.com
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 2 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 31.211 ms, median 31.848 ms (5 successful)
+  Handshake time: min 35.669 ms, median 36.013 ms (5 successful)
+Exit status: 0
+
+=== handshake california ===
+Started: 2026-12-10T20:05:12Z
+mirrors.ocf.berkeley.edu:443
+  Trial 1:
+    DNS: 0.752 ms for mirrors.ocf.berkeley.edu -> 169.229.200.70:443
+    Connect: 24.422 ms
+    4-tuple: local=10.0.0.188:59894 remote=169.229.200.70:443
+    Handshake: 34.095 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 2:
+    DNS: 0.597 ms for mirrors.ocf.berkeley.edu -> 169.229.200.70:443
+    Connect: 24.603 ms
+    4-tuple: local=10.0.0.188:59908 remote=169.229.200.70:443
+    Handshake: 34.539 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 3:
+    DNS: 0.952 ms for mirrors.ocf.berkeley.edu -> 169.229.200.70:443
+    Connect: 24.788 ms
+    4-tuple: local=10.0.0.188:59910 remote=169.229.200.70:443
+    Handshake: 34.579 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 4:
+    DNS: 0.721 ms for mirrors.ocf.berkeley.edu -> 169.229.200.70:443
+    Connect: 24.539 ms
+    4-tuple: local=10.0.0.188:59914 remote=169.229.200.70:443
+    Handshake: 34.385 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 5:
+    DNS: 0.558 ms for mirrors.ocf.berkeley.edu -> 169.229.200.70:443
+    Connect: 24.456 ms
+    4-tuple: local=10.0.0.188:59922 remote=169.229.200.70:443
+    Handshake: 35.298 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): apt.ocf.berkeley.edu, apt.ocf.io, fallingrocks.ocf.berkeley.edu, fallingrocks.ocf.io, mirrors.ocf.berkeley.edu, mirrors.ocf.io
+  Validity: 90.00 days total, 43.89 days remaining
+  Chain (server order):
+    [1] Subject: CN=fallingrocks.ocf.berkeley.edu
+        Issuer:  CN=YE1,O=Let's Encrypt,C=US
+    [2] Subject: CN=YE1,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YE,O=ISRG,C=US
+    [3] Subject: CN=Root YE,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X2,O=Internet Security Research Group,C=US
+    [4] Subject: CN=ISRG Root X2,O=Internet Security Research Group,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - mirrors.ocf.berkeley.edu matches DNS SAN mirrors.ocf.berkeley.edu
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 24.422 ms, median 24.539 ms (5 successful)
+  Handshake time: min 34.095 ms, median 34.539 ms (5 successful)
+Exit status: 0
+
+=== handshake new_york ===
+Started: 2026-12-10T20:05:13Z
+mirrors.rit.edu:443
+  Trial 1:
+    DNS: 0.912 ms for mirrors.rit.edu -> 129.21.171.72:443
+    Connect: 72.525 ms
+    4-tuple: local=10.0.0.188:58142 remote=129.21.171.72:443
+    Handshake: 75.154 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 2:
+    DNS: 0.661 ms for mirrors.rit.edu -> 129.21.171.72:443
+    Connect: 72.544 ms
+    4-tuple: local=10.0.0.188:58144 remote=129.21.171.72:443
+    Handshake: 74.859 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 3:
+    DNS: 0.497 ms for mirrors.rit.edu -> 129.21.171.72:443
+    Connect: 72.527 ms
+    4-tuple: local=10.0.0.188:58160 remote=129.21.171.72:443
+    Handshake: 75.039 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 4:
+    DNS: 0.568 ms for mirrors.rit.edu -> 129.21.171.72:443
+    Connect: 72.018 ms
+    4-tuple: local=10.0.0.188:58172 remote=129.21.171.72:443
+    Handshake: 74.572 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 5:
+    DNS: 0.444 ms for mirrors.rit.edu -> 129.21.171.72:443
+    Connect: 72.201 ms
+    4-tuple: local=10.0.0.188:58176 remote=129.21.171.72:443
+    Handshake: 74.955 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): mirrors.rit.edu
+  Validity: 198.00 days total, 168.89 days remaining
+  Chain (server order):
+    [1] Subject: CN=mirrors.rit.edu
+        Issuer:  CN=SSL.com TLS Issuing RSA CA R1,O=SSL Corporation,C=US
+    [2] Subject: CN=SSL.com TLS Issuing RSA CA R1,O=SSL Corporation,C=US
+        Issuer:  CN=SSL.com TLS RSA Root CA 2022,O=SSL Corporation,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - mirrors.rit.edu matches DNS SAN mirrors.rit.edu
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 2 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 72.018 ms, median 72.525 ms (5 successful)
+  Handshake time: min 74.572 ms, median 74.955 ms (5 successful)
+Exit status: 0
+
+=== handshake germany ===
+Started: 2026-12-10T20:05:13Z
+ftp.fau.de:443
+  Trial 1:
+    DNS: 0.874 ms for ftp.fau.de -> 131.188.12.211:443
+    Connect: 151.369 ms
+    4-tuple: local=10.0.0.188:48516 remote=131.188.12.211:443
+    Handshake: 161.126 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 2:
+    DNS: 0.964 ms for ftp.fau.de -> 131.188.12.211:443
+    Connect: 149.022 ms
+    4-tuple: local=10.0.0.188:48526 remote=131.188.12.211:443
+    Handshake: 156.670 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 3:
+    DNS: 1.868 ms for ftp.fau.de -> 131.188.12.211:443
+    Connect: 161.607 ms
+    4-tuple: local=10.0.0.188:48532 remote=131.188.12.211:443
+    Handshake: 166.544 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 4:
+    DNS: 0.641 ms for ftp.fau.de -> 131.188.12.211:443
+    Connect: 154.584 ms
+    4-tuple: local=10.0.0.188:48540 remote=131.188.12.211:443
+    Handshake: 161.680 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+  Trial 5:
+    DNS: 0.694 ms for ftp.fau.de -> 131.188.12.211:443
+    Connect: 150.633 ms
+    4-tuple: local=10.0.0.188:48556 remote=131.188.12.211:443
+    Handshake: 157.018 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group x25519
+Certificate:
+  Subject Alternative Names (DNS): ftp.fau.de, ftp.uni-erlangen.de, ftp.rrze.uni-erlangen.de
+  Validity: 199.00 days total, 162.52 days remaining
+  Chain (server order):
+    [1] Subject: CN=ftp.fau.de,O=Friedrich-Alexander-Universitaet Erlangen-Nuernberg,ST=Bayern,C=DE
+        Issuer:  CN=GEANT TLS ECC 1,O=Hellenic Academic and Research Institutions CA,C=GR
+    [2] Subject: CN=GEANT TLS ECC 1,O=Hellenic Academic and Research Institutions CA,C=GR
+        Issuer:  CN=HARICA TLS ECC Root CA 2021,O=Hellenic Academic and Research Institutions CA,C=GR
+    [3] Subject: CN=HARICA TLS ECC Root CA 2021,O=Hellenic Academic and Research Institutions CA,C=GR
+        Issuer:  CN=Hellenic Academic and Research Institutions ECC RootCA 2015,O=Hellenic Academic and Research Institutions Cert. Authority,L=Athens,C=GR
+  dates   ok - all server certificates are valid now
+  name    ok - ftp.fau.de matches DNS SAN ftp.fau.de
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 2 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 149.022 ms, median 151.369 ms (5 successful)
+  Handshake time: min 156.670 ms, median 161.126 ms (5 successful)
+Exit status: 0
+
+=== handshake japan ===
+Started: 2026-12-10T20:05:15Z
+ftp.jaist.ac.jp:443
+  Trial 1:
+    DNS: 0.678 ms for ftp.jaist.ac.jp -> 150.65.7.130:443
+    Connect: 108.144 ms
+    4-tuple: local=10.0.0.188:33912 remote=150.65.7.130:443
+    Handshake: 222.226 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group secp256r1
+  Trial 2:
+    DNS: 0.461 ms for ftp.jaist.ac.jp -> 150.65.7.130:443
+    Connect: 107.571 ms
+    4-tuple: local=10.0.0.188:33928 remote=150.65.7.130:443
+    Handshake: 220.660 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group secp256r1
+  Trial 3:
+    DNS: 0.562 ms for ftp.jaist.ac.jp -> 150.65.7.130:443
+    Connect: 107.141 ms
+    4-tuple: local=10.0.0.188:33940 remote=150.65.7.130:443
+    Handshake: 220.099 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group secp256r1
+  Trial 4:
+    DNS: 0.481 ms for ftp.jaist.ac.jp -> 150.65.7.130:443
+    Connect: 107.558 ms
+    4-tuple: local=10.0.0.188:33956 remote=150.65.7.130:443
+    Handshake: 274.550 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group secp256r1
+  Trial 5:
+    DNS: 0.541 ms for ftp.jaist.ac.jp -> 150.65.7.130:443
+    Connect: 106.907 ms
+    4-tuple: local=10.0.0.188:33962 remote=150.65.7.130:443
+    Handshake: 288.647 ms; TLS TLSv1.3; cipher TLS_AES_256_GCM_SHA384; group secp256r1
+Certificate:
+  Subject Alternative Names (DNS): ftp.jaist.ac.jp
+  Validity: 90.00 days total, 71.82 days remaining
+  Chain (server order):
+    [1] Subject: CN=ftp.jaist.ac.jp
+        Issuer:  CN=YE2,O=Let's Encrypt,C=US
+    [2] Subject: CN=YE2,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YE,O=ISRG,C=US
+    [3] Subject: CN=Root YE,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X2,O=Internet Security Research Group,C=US
+    [4] Subject: CN=ISRG Root X2,O=Internet Security Research Group,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - ftp.jaist.ac.jp matches DNS SAN ftp.jaist.ac.jp
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 106.907 ms, median 107.558 ms (5 successful)
+  Handshake time: min 220.099 ms, median 222.226 ms (5 successful)
+Exit status: 0
+
+=== bad certificate expired.badssl.com ===
+Started: 2026-12-10T20:05:17Z
+expired.badssl.com:443
+  Trial 1:
+    DNS: 0.783 ms for expired.badssl.com -> 104.154.89.105:443
+    Connect: 51.879 ms
+    4-tuple: local=10.0.0.188:42470 remote=104.154.89.105:443
+    Handshake: 127.920 ms; TLS TLSv1.2; cipher ECDHE-RSA-AES128-GCM-SHA256; group secp256r1
+Certificate:
+  Subject Alternative Names (DNS): *.badssl.com, badssl.com
+  Validity: 4.00 days total, -4259.84 days remaining
+  Chain (server order):
+    [1] Subject: CN=*.badssl.com,OU=PositiveSSL Wildcard,OU=Domain Control Validated
+        Issuer:  CN=COMODO RSA Domain Validation Secure Server CA,O=COMODO CA Limited,L=Salford,ST=Greater Manchester,C=GB
+    [2] Subject: CN=COMODO RSA Domain Validation Secure Server CA,O=COMODO CA Limited,L=Salford,ST=Greater Manchester,C=GB
+        Issuer:  CN=COMODO RSA Certification Authority,O=COMODO CA Limited,L=Salford,ST=Greater Manchester,C=GB
+    [3] Subject: CN=COMODO RSA Certification Authority,O=COMODO CA Limited,L=Salford,ST=Greater Manchester,C=GB
+        Issuer:  CN=AddTrust External CA Root,OU=AddTrust External TTP Network,O=AddTrust AB,C=SE
+  dates   FAIL - certificate 1 is not valid right now
+  name    ok - expired.badssl.com matches DNS SAN *.badssl.com
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 2 verifies to an issuer in the system trust store
+  OpenSSL: FAIL (certificate has expired)
+  Overall: FAIL
+  Connect time: min 51.879 ms, median 51.879 ms (1 successful)
+  Handshake time: min 127.920 ms, median 127.920 ms (1 successful)
+Exit status: 2
+
+=== bad certificate wrong.host.badssl.com ===
+Started: 2026-12-10T20:05:17Z
+wrong.host.badssl.com:443
+  Trial 1:
+    DNS: 0.906 ms for wrong.host.badssl.com -> 104.154.89.105:443
+    Connect: 50.274 ms
+    4-tuple: local=10.0.0.188:42486 remote=104.154.89.105:443
+    Handshake: 104.917 ms; TLS TLSv1.2; cipher ECDHE-RSA-AES128-GCM-SHA256; group secp256r1
+Certificate:
+  Subject Alternative Names (DNS): *.badssl.com, badssl.com
+  Validity: 90.00 days total, 81.00 days remaining
+  Chain (server order):
+    [1] Subject: CN=*.badssl.com
+        Issuer:  CN=YR2,O=Let's Encrypt,C=US
+    [2] Subject: CN=YR2,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YR,O=ISRG,C=US
+    [3] Subject: CN=Root YR,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    FAIL - host does not match any DNS subject alternative name
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: FAIL (hostname mismatch)
+  Overall: FAIL
+  Connect time: min 50.274 ms, median 50.274 ms (1 successful)
+  Handshake time: min 104.917 ms, median 104.917 ms (1 successful)
+Exit status: 2
+
+=== bad certificate self-signed.badssl.com ===
+Started: 2026-12-10T20:05:17Z
+self-signed.badssl.com:443
+  Trial 1:
+    DNS: 0.748 ms for self-signed.badssl.com -> 104.154.89.105:443
+    Connect: 52.346 ms
+    4-tuple: local=10.0.0.188:42494 remote=104.154.89.105:443
+    Handshake: 115.702 ms; TLS TLSv1.2; cipher ECDHE-RSA-AES128-GCM-SHA256; group secp256r1
+Certificate:
+  Subject Alternative Names (DNS): *.badssl.com, badssl.com
+  Validity: 730.00 days total, 728.04 days remaining
+  Chain (server order):
+    [1] Subject: CN=*.badssl.com,O=BadSSL,L=San Francisco,ST=California,C=US
+        Issuer:  CN=*.badssl.com,O=BadSSL,L=San Francisco,ST=California,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - self-signed.badssl.com matches DNS SAN *.badssl.com
+  links   ok - no adjacent certificate links to verify
+  root    FAIL - no certificate in the chain is signed by a root in the system trust store
+  OpenSSL: FAIL (self-signed certificate)
+  Overall: FAIL
+  Connect time: min 52.346 ms, median 52.346 ms (1 successful)
+  Handshake time: min 115.702 ms, median 115.702 ms (1 successful)
+Exit status: 2
+
+=== bad certificate untrusted-root.badssl.com ===
+Started: 2026-12-10T20:05:17Z
+untrusted-root.badssl.com:443
+  Trial 1:
+    DNS: 0.692 ms for untrusted-root.badssl.com -> 104.154.89.105:443
+    Connect: 53.636 ms
+    4-tuple: local=10.0.0.188:42504 remote=104.154.89.105:443
+    Handshake: 111.187 ms; TLS TLSv1.2; cipher ECDHE-RSA-AES128-GCM-SHA256; group secp256r1
+Certificate:
+  Subject Alternative Names (DNS): *.badssl.com, badssl.com
+  Validity: 730.00 days total, 728.04 days remaining
+  Chain (server order):
+    [1] Subject: CN=*.badssl.com,O=BadSSL,L=San Francisco,ST=California,C=US
+        Issuer:  CN=BadSSL Untrusted Root Certificate Authority,O=BadSSL,L=San Francisco,ST=California,C=US
+    [2] Subject: CN=BadSSL Untrusted Root Certificate Authority,O=BadSSL,L=San Francisco,ST=California,C=US
+        Issuer:  CN=BadSSL Untrusted Root Certificate Authority,O=BadSSL,L=San Francisco,ST=California,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - untrusted-root.badssl.com matches DNS SAN *.badssl.com
+  links   ok - all adjacent issuer names and signatures match
+  root    FAIL - no certificate in the chain is signed by a root in the system trust store
+  OpenSSL: FAIL (self-signed certificate in certificate chain)
+  Overall: FAIL
+  Connect time: min 53.636 ms, median 53.636 ms (1 successful)
+  Handshake time: min 111.187 ms, median 111.187 ms (1 successful)
+Exit status: 2
+
+=== bad certificate revoked.badssl.com ===
+Started: 2026-12-10T20:05:18Z
+revoked.badssl.com:443
+  Trial 1:
+    DNS: 0.698 ms for revoked.badssl.com -> 104.154.89.105:443
+    Connect: 59.238 ms
+    4-tuple: local=10.0.0.188:42518 remote=104.154.89.105:443
+    Handshake: 158.365 ms; TLS TLSv1.2; cipher ECDHE-ECDSA-AES128-GCM-SHA256; group secp256r1
+Certificate:
+  Subject Alternative Names (DNS): revoked.badssl.com
+  Validity: 90.00 days total, 67.00 days remaining
+  Chain (server order):
+    [1] Subject: CN=revoked.badssl.com
+        Issuer:  CN=YE1,O=Let's Encrypt,C=US
+    [2] Subject: CN=YE1,O=Let's Encrypt,C=US
+        Issuer:  CN=Root YE,O=ISRG,C=US
+    [3] Subject: CN=Root YE,O=ISRG,C=US
+        Issuer:  CN=ISRG Root X2,O=Internet Security Research Group,C=US
+    [4] Subject: CN=ISRG Root X2,O=Internet Security Research Group,C=US
+        Issuer:  CN=ISRG Root X1,O=Internet Security Research Group,C=US
+  dates   ok - all server certificates are valid now
+  name    ok - revoked.badssl.com matches DNS SAN revoked.badssl.com
+  links   ok - all adjacent issuer names and signatures match
+  root    ok - certificate 3 verifies to an issuer in the system trust store
+  OpenSSL: ok (ok)
+  Overall: PASS
+  Connect time: min 59.238 ms, median 59.238 ms (1 successful)
+  Handshake time: min 158.365 ms, median 158.365 ms (1 successful)
+Exit status: 0
+
+=== download utah trial 1 ===
+Started: 2026-12-10T20:05:18Z
+time_namelookup=0.000651 time_connect=0.035341 time_appconnect=0.073095 time_starttransfer=0.105122 time_total=0.434695 tuple=10.0.0.188:60136 -> 198.60.22.13:443 http_status=200 bytes=13335627 speed_bytes_per_second=30678123
+curl exit status: 0
+
+=== download utah trial 2 ===
+Started: 2026-12-10T20:05:18Z
+time_namelookup=0.000684 time_connect=0.032594 time_appconnect=0.070356 time_starttransfer=0.102678 time_total=0.441286 tuple=10.0.0.188:60142 -> 198.60.22.13:443 http_status=200 bytes=13335627 speed_bytes_per_second=30219918
+curl exit status: 0
+
+=== download japan trial 1 ===
+Started: 2026-12-10T20:05:19Z
+time_namelookup=0.000734 time_connect=0.107862 time_appconnect=0.336335 time_starttransfer=35.102196 time_total=54.628652 tuple=10.0.0.188:33968 -> 150.65.7.130:443 http_status=200 bytes=13335627 speed_bytes_per_second=244114
+curl exit status: 0
+
+=== download japan trial 2 ===
+Started: 2026-12-10T20:06:13Z
+time_namelookup=0.000712 time_connect=0.107615 time_appconnect=0.400087 time_starttransfer=4.371310 time_total=63.577494 tuple=10.0.0.188:35598 -> 150.65.7.130:443 http_status=200 bytes=13335627 speed_bytes_per_second=209753
+curl exit status: 0
+
+=== route mirrors.xmission.com ===
+Started: 2026-12-10T20:07:17Z
+Start: 2026-12-10T20:07:17+0000
+HOST: codespaces-62764e           Loss%   Snt   Last   Avg  Best  Wrst StDev
+  1. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  2. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  3. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  4. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  5. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  6. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  7. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  8. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+  9. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+ 10. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+ 11. AS???    ???                 100.0     3    0.0   0.0   0.0   0.0   0.0
+ 12. AS6315   198.60.22.13        33.3%     3   31.5  31.7  31.5  32.0   0.4
+
+=== route ftp.jaist.ac.jp ===
+Started: 2026-12-10T20:07:34Z
+Start: 2026-12-10T20:07:34+0000
+HOST: codespaces-62764e           Loss%   Snt   Last   Avg  Best  Wrst StDev
+
+=== neighbors again ===
+Started: 2026-12-10T20:07:42Z
+10.0.0.1 dev eth0 lladdr 12:34:56:78:9a:bc REACHABLE 
+
+Summary: elapsed 165 seconds; handshake targets failed: 0; download targets failed: 0.
